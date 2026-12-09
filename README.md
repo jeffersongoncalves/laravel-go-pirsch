@@ -2,6 +2,10 @@
 
 # Laravel Go Pirsch
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-pirsch?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-pirsch/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-pirsch/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-pirsch/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-pirsch?style=flat-square)](LICENSE.md)
+
 [Pirsch Analytics script](https://pirsch.io) for [Laravel for Go](https://go.laravel.com), with its settings stored in the database: change them without a deploy.
 
 Go port of [jeffersongoncalves/laravel-pirsch](https://github.com/jeffersongoncalves/laravel-pirsch). The settings live in the same `settings` rows (group `pirsch`), through [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a PHP app and a Go app can share them.
